@@ -18,7 +18,7 @@ Main findings:
 Brain Tumor Multimodal Image (CT and MRI) by Murtoza, M.G. (2024), Kaggle.
 https://www.kaggle.com/datasets/murtozalikhon/brain-tumor-multimodal-image-ct-and-mri
 
-Licence: CC BY-NC-SA 4.0. The original images are **not** included in this repository. Some Grad-CAM figures show scans from the dataset and are shared for non-commercial, academic use with this attribution. The dataset is not patient-paired, has no patient IDs, and some images have burned-in text.
+Licence: CC BY-NC-SA 4.0. The original images are **not** included in this repository. A few Grad-CAM figures show individual scans from the dataset (non-commercial, academic use, with this attribution). Some scans contain burned-in text, so the Grad-CAM figure that showed such text has been removed. The dataset is not patient-paired and has no patient IDs.
 
 ## Status
 
